@@ -55,7 +55,6 @@ The analytical backbone: 8 interconnected sheets & 391 live formulas :)
 - **Sensitivity Analysis** — One way and two way tables with conditional formatting
 - **Geographic Opportunity** — ARPU convergence modeling across 5 scenarios
 - **Monte Carlo Simulation** — 1,000 iterations with distribution histogram and probability stats
-- **Dashboard** — Executive summary with KPIs, risk matrix, and strategic options
 
 Built with super IB standard color coding (blue = inputs, black = formulas), cross sheet references, data validation dropdowns, and scenario switching.
 
