@@ -1,6 +1,6 @@
 """
 Pinterest Monte Carlo Revenue Simulation
-=========================================
+
 Runs 10,000 simulations to model the range of Pinterest's 
 near-term revenue outcomes under uncertainty.
 
@@ -15,9 +15,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 import pandas as pd
 
-# ============================================================
 # SETUP
-# ============================================================
 np.random.seed(42)  # keeps results reproducible (learned this the hard way)
 N = 10_000
 
@@ -39,9 +37,7 @@ params = {
     'ad_price_chg':    (-0.10, 0.08),  # prices declining 14-22% annually
 }
 
-# ============================================================
 # RUN SIMULATION
-# ============================================================
 print(f"Running {N:,} simulations...")
 
 results = []
@@ -77,9 +73,7 @@ for i in range(N):
 df = pd.DataFrame(results)
 print("Done!\n")
 
-# ============================================================
-# SUMMARY STATISTICS
-# ============================================================
+# SUMMARY STATS
 print("=" * 50)
 print("SIMULATION RESULTS")
 print("=" * 50)
@@ -94,9 +88,7 @@ print(f"  P(Rev < current):   {(df['total'] < CURRENT_TOTAL).mean():.1%}")
 print(f"  P(Rev > $5,000M):   {(df['total'] > 5000).mean():.1%}")
 print("=" * 50)
 
-# ============================================================
 # CHART 1: Revenue Distribution
-# ============================================================
 fig, ax = plt.subplots(figsize=(10, 5))
 
 ax.hist(df['total'], bins=50, color='steelblue', edgecolor='white', linewidth=0.3)
@@ -117,9 +109,7 @@ plt.savefig('chart1_distribution.png', dpi=150)
 plt.show()
 print("Chart 1 saved.")
 
-# ============================================================
 # CHART 2: Which variables matter most? (Tornado chart)
-# ============================================================
 # note: i didn't know what a tornado chart was before this project
 # its basically "if this one variable goes bad, how much does revenue move?"
 # you compare the 10th percentile (bad case) vs 90th (good case) for each input
@@ -176,9 +166,7 @@ plt.savefig('chart2_tornado.png', dpi=150)
 plt.show()
 print("Chart 2 saved.")
 
-# ============================================================
 # CHART 3: Revenue by region (box plot)
-# ============================================================
 fig, ax = plt.subplots(figsize=(10, 5))
 
 region_data = [df['us'], df['eu'], df['row']]
@@ -202,9 +190,7 @@ plt.savefig('chart3_regional.png', dpi=150)
 plt.show()
 print("Chart 3 saved.")
 
-# ============================================================
 # CHART 4: Cumulative probability
-# ============================================================
 fig, ax = plt.subplots(figsize=(10, 5))
 
 sorted_rev = np.sort(df['total'])
@@ -236,9 +222,7 @@ plt.savefig('chart4_cumulative.png', dpi=150)
 plt.show()
 print("Chart 4 saved.")
 
-# ============================================================
 # CHART 5: Scatter (engagement vs revenue)
-# ============================================================
 fig, axes = plt.subplots(1, 2, figsize=(12, 5))
 
 # Engagement vs Revenue
