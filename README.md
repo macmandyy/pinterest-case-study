@@ -59,14 +59,6 @@ The analytical backbone: 8 interconnected sheets & 391 live formulas :)
 
 Built with super IB standard color coding (blue = inputs, black = formulas), cross sheet references, data validation dropdowns, and scenario switching.
 
-### Strategy Deck (.pptx)
-18 slide consulting presentation attempting to follow the full MBB arc as researched:
-
-Executive Question → Industry Context → Business Model → Revenue Concentration → Monetization Gap → AI Disruption Pathways → Financial Trajectory → Scenario Modeling → Sensitivity Analysis → Monte Carlo Results → Revenue Drivers → Strategic Options → Prioritization Matrix → Geographic Opportunity → Operating Leverage → Recommendation → Appendix
-
-### Written Case Study (.docx)
-~1,100 word structured analysis covering business model mechanics, financial insights, AI disruption pathways, scenario results, and prioritized strategic recommendations.
-
 ### Monte Carlo Simulation (Python)
 This is the part I had the most fun building. The Jupyter notebook (`pinterest_monte_carlo.ipynb`) runs 10,000 stochastic simulations varying six parameters simultaneously and visualizes the results, up from the 1,000 we ran in Excel (because being able to scale is awesome). GitHub renders the notebook with all charts inline, so you can read the full analysis without downloading anything.
 
@@ -116,7 +108,6 @@ Where WAU/MAU = 62% (reported), sessions estimated from engagement trends, ads/s
 | **Python** | numpy, matplotlib, pandas; Monte Carlo simulation; histogram, tornado, box plot, CDF, and scatter visualizations |
 | **Strategic Analysis** | MBB problem framing, hypothesis driven structure, prioritization matrices, competitive mapping |
 | **Management Commentary** | Earnings call transcript analysis, narrative vs data testing, analyst sentiment synthesis |
-| **Communication** | Executive presentation design, structured written analysis, visual data storytelling |
 
 ---
 
